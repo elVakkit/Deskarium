@@ -1,0 +1,6 @@
+Deskarium surum 1
+surum=4.1
+yapi=1
+dosya=Deskarium.exe
+boy=15109120
+sha256=0bdc18f49e4093daa8ba06d0461b49143e7ab7c945cd6495fd17fbaccf77310e
